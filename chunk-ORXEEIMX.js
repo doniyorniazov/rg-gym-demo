@@ -1,1 +1,0 @@
-import{d as t}from"./chunk-YXFH46KM.js";import{xc as r}from"./chunk-Q7IJHQAJ.js";function n(i){return i.visits?r("{price} a visit",{price:t(Math.round(i.price/i.visits))}):r("{price} a month",{price:t(Math.round(i.price/i.durationMonths))})}export{n as a};
